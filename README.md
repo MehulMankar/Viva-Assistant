@@ -1,4 +1,4 @@
-## **Engineering Viva Assistant** 
+## **Viva Assistant** 
 
 A Retrieval-Augmented Generation (RAG) application that allows students to ask questions from PDF notes and receive AI-generated answers. 
 
